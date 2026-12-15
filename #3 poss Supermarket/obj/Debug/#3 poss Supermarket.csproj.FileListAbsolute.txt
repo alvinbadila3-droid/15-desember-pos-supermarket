@@ -1,0 +1,14 @@
+C:\Users\HP\source\repos\#3 poss Supermarket\#3 poss Supermarket\bin\Debug\#3 poss Supermarket.exe.config
+C:\Users\HP\source\repos\#3 poss Supermarket\#3 poss Supermarket\bin\Debug\#3 poss Supermarket.exe
+C:\Users\HP\source\repos\#3 poss Supermarket\#3 poss Supermarket\bin\Debug\#3 poss Supermarket.pdb
+C:\Users\HP\source\repos\#3 poss Supermarket\#3 poss Supermarket\obj\Debug\#3 poss Supermarket.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\#3 poss Supermarket\#3 poss Supermarket\obj\Debug\_3_poss_Supermarket.Form1.resources
+C:\Users\HP\source\repos\#3 poss Supermarket\#3 poss Supermarket\obj\Debug\_3_poss_Supermarket.MasterProduct.resources
+C:\Users\HP\source\repos\#3 poss Supermarket\#3 poss Supermarket\obj\Debug\_3_poss_Supermarket.Properties.Resources.resources
+C:\Users\HP\source\repos\#3 poss Supermarket\#3 poss Supermarket\obj\Debug\_3_poss_Supermarket.transaksi.resources
+C:\Users\HP\source\repos\#3 poss Supermarket\#3 poss Supermarket\obj\Debug\#3 poss Supermarket.csproj.GenerateResource.cache
+C:\Users\HP\source\repos\#3 poss Supermarket\#3 poss Supermarket\obj\Debug\#3 poss Supermarket.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\#3 poss Supermarket\#3 poss Supermarket\obj\Debug\#3 poss Supermarket.exe
+C:\Users\HP\source\repos\#3 poss Supermarket\#3 poss Supermarket\obj\Debug\#3 poss Supermarket.pdb
+C:\Users\HP\source\repos\#3 poss Supermarket\#3 poss Supermarket\obj\Debug\_3_poss_Supermarket.admindasbord.resources
+C:\Users\HP\source\repos\#3 poss Supermarket\#3 poss Supermarket\obj\Debug\_3_poss_Supermarket.kasirdasbord.resources
